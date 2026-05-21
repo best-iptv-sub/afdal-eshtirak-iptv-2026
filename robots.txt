@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afdal-eshtirak-iptv-2026.github.io/sitemap.xml
